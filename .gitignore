@@ -1,0 +1,45 @@
+#Python Env
+venv/
+env/
+.venv/
+
+#Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#Environment variables
+.env
+.env.local
+
+#Datasets (ML projects)
+datasets/*
+!datasets/.gitkeep
+training_data/
+card_images/
+
+#Model files
+models/
+*.pt
+*.pth
+*.onnx
+*.h5
+
+#Node modules (frontend)
+node_modules/
+
+#Build Outputs
+dist/
+build/
+
+#OS files
+.DS_Store
+.idea/
+*.log
+*.sqlite3
+*.db
+Thumbs.db
+
+#VSCode settings
+.vscode/
