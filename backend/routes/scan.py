@@ -1,5 +1,6 @@
 from charset_normalizer import detect
 from fastapi import APIRouter, UploadFile
+from services.card_detector import detect_cards
 
 router = APIRouter()
 
